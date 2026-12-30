@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #0062ff;
+  --page: #fafafa;
+  --surface: #ffffff;
+  --tint: #f0f7ff;
+  --text: #0f172a;
+  --text-strong: #000829;
+  --border: #e5e5e5;
+  --muted: #64748b;
+  --input-border: #d7e4f7;
+}
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-tint: var(--tint);
+  --color-text: var(--text);
+  --color-text-strong: var(--text-strong);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-input: var(--input-border);
+  --font-sans: "Cairo", sans-serif;
+  --radius-control: 10px;
+  --radius-card: 12px;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page);
+  color: var(--text);
+  font-family: "Cairo", sans-serif;
+}
+
+button,
+[type="button"],
+[type="submit"],
+[type="reset"],
+[role="button"] {
+  cursor: pointer;
+}
+
+button:disabled,
+[type="button"]:disabled,
+[type="submit"]:disabled,
+[type="reset"]:disabled {
+  cursor: not-allowed;
+}
+
+@media (max-width: 1023px) {
+  html[dir="ltr"] .admin-nav-closed {
+    transform: translateX(-100%);
+  }
+
+  html[dir="rtl"] .admin-nav-closed {
+    transform: translateX(100%);
+  }
+}
